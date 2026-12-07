@@ -1,4 +1,4 @@
-Dashboard Verce
+Dashboard Vercel
 <img width="1600" height="721" alt="image" src="https://github.com/user-attachments/assets/41c01d09-89d9-478b-aa31-d7b0f43e3b75" />
 GET All Komik
 <img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/fe53dace-12a5-4568-b964-850393953b03" />
