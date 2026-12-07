@@ -7,7 +7,7 @@ POST Register
 POST Login
 <img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/71947d54-5ac4-424b-8581-f8d052653111" />
 POST Create Komik
-<img width="1600" height="851" alt="image" src="https://github.com/user-attachments/assets/383802fd-4b67-4ead-9e8d-b49bdd59a8ea" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/0b70b68f-71f5-47c5-8869-b532de75c7f9" />
 GET Komik by ID
 <img width="1600" height="851" alt="image" src="https://github.com/user-attachments/assets/95f90d27-6a15-4f1d-b4c6-b314fbfcc2d0" />
 PUT Update Komik
